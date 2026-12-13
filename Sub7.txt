@@ -3,6 +3,8 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#@meliproxyy
+vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#🇩🇪All⁶ | @BigSmoke_Config
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?encryption=none&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&path=/&headers={  "Host": ""}#🇩🇪All⁶ | @canfingV2rayNG
 vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dgmhuqm87ko3p.cloudfront.net#@VPsave
 vless://26843758-24de-4f76-b5d0-624038e353c4@153.52.85.198:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl11.h1clayd.click&sid=c71118d9399fb8c2#@NexGozar | 13
@@ -501,5 +503,3 @@ vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@leviko-tr8585.shopingggg.ir:8443?en
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?flow=&type=tcp&headerType=http&host=play.googleapis.com&path=&security=none#🇹🇷@NOFILTERING2
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#🇹🇷242794 | ⚡️Telegram = t.me/SOSkeyNET
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#YFZ 700 @Outline_Vpn
-vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@147.45.213.191:443?flow=xtls-rprx-vision&security=reality&sni=folio245.illustrates.help&fp=chrome&pbk=uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y&sid=db45c4b584b4c3d8&encryption=none&type=tcp#@VPsave
-vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@168.113.137.79:443?security=tls&sni=ledger79.illustrates.help&alpn=http/1.1&fp=chrome&type=ws&path=/api/ledger/v79-nl&encryption=none#@VPsave
