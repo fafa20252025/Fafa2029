@@ -3,15 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://084f73fd-4a2f-4d76-a26a-a51d738f35d6@185.227.137.69:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.digiturunc.com&fp=chrome&pbk=D0XU_vaxhJewIPzWLbXIVHfoq68Jcu48HUp9I4r30xU&sid=d211e464747fdf2c#🇹🇷 @UpsetVPN
-vless://086bf957-9cd0-4e55-8280-bbef10435b41@ai.smrtai.top:443?security=reality&encryption=none&pbk=R-w7BpNgtryZRBMyRoHx81OnjzAwrKhVtV1EUKLFJzc&host=/?TELEGRAMвҖ”V2ray_confiig&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=086bf957#🔵@chillguy_vpn
-vless://08769909-d06c-4585-9092-b051786aeeb4@nanebaget.dpdns.org:443?path=/ws/08769909-d06c-4585-9092-b051786aeeb4&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=nanebaget.dpdns.org&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=nanebaget.dpdns.org#All Operators @MaSTeRSeRVeR1
-vless://08a64dd6-44ed-4b95-ab1f-bce3618b7730@196.240.4.31:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=08a64dd6.ferrin.uk#@ICV2RAY
-vless://08a64dd6-44ed-4b95-ab1f-bce3618b7730@196.240.4.31:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=08a64dd6.ferrin.uk#@MigMigVPNSHOP
-vless://08a64dd6-44ed-4b95-ab1f-bce3618b7730@196.240.4.31:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=08a64dd6.ferrin.uk#@NexGozar | 14
-vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@13.143.184.179:443?security=reality&encryption=none&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-8.worlds-aii-agents.com&sid=c1f4f0440051d708#@MTMVPN-211
-vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@13.143.184.179:443?security=reality&encryption=none&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-8.worlds-aii-agents.com&sid=c1f4f0440051d708#@meliproxyy
-vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@13.143.184.179:443?security=reality&encryption=none&pbk=KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-8.worlds-aii-agents.com&sid=c1f4f0440051d708#Tel@MARAMBASHI 🇺🇦
 vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-7.worlds-aii-agents.com&fp=chrome&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&sid=05c64cfb7602db7f&type=tcp&headerType=none#@V2ray_confiig
 vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=assets-sh-7.worlds-aii-agents.com&fp=chrome&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&sid=05c64cfb7602db7f&type=tcp&headerType=none#@meliproxyy
 vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?security=reality&encryption=none&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-7.worlds-aii-agents.com&sid=05c64cfb7602db7f#@MTMVPN-213
@@ -503,3 +494,12 @@ vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@6ccde8x.de18.safetunn.shop:443?encr
 vless://25e0282e-7bb8-4aeb-be15-b5b610f2235a@www.speedtest.net:443?path=/eyJqdW5rIjoiczlRdnZ2OTdrdWFwQyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzI2MDI6ZmM1OTpiMDo2NDo6XSJdfQ==?ed=2560&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=jolly-snowflake-951d.apextunnelnumber3.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=jOLLY-snOwFlAKE-951d.apExtunNElnumbEr3.WORkERS.deV#TEL;Father_vpn
 vless://25f3beef-a4b6-40bc-aa74-17a0f89f683c@169.58.143.21:443?path=/&security=tls&encryption=none&insecure=0&host=telegram.us&type=ws&allowInsecure=0&sni=finite-node.rtxconfigz.com#@hopev2ray🤎
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@152.228.162.19:80?path=/vless/&security=none&encryption=none&type=ws#@hopev2ray💙
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@V2ray_Alpha🤯 1
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@V2ray_confiig
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🌱
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🌳
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🍒
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🍪
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=none&encryption=none&host=ov-france1.09vpn.com&type=ws#@FarazV2ray
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=none&encryption=none&host=ov-france1.09vpn.com&type=ws#@V2raySamanbot
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=none&encryption=none&host=ov-france1.09vpn.com&type=ws#YFZ 756 @Outline_Vpn
