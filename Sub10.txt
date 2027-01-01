@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d23br0fn2cyr09.cloudfront.net&fp=chrome&type=httpupgrade&allowInsecure=0&sni=d23br0fn2cyr09.cloudfront.net#@monix_shop8 🇹🇷
-vless://8b8dcca7-39f6-47ed-90ac-597eb3b206ee@am255.amin5646.ir:2082?type=xhttp&encryption=none&path=/telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY-telegram,@BINEXTIFY?ed=2560&host=am290.amin5646.ir&mode=auto&security=none#Telegram : @BinexTiFy 🇩🇪
 vless://8b9ba800-3689-4361-80f3-ce1cecdaef04@ud-hel3.honeycdn.org:8443?mode=stream-up&path=/be238a256189&security=reality&encryption=none&extra={#@VPsave
 vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@82.24.154.83:443/?type=xhttp&encryption=none&flow=&sni=19636dx.pl15.hollins.pics&fp=chrome&security=reality&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c#تو کانال نتورلد نباشید قطع میشن@networld_vpn
 vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@82.24.154.83:443?security=reality&sni=19636dx.pl15.hollins.pics&fp=chrome&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&type=xhttp&mode=auto&host=19636dx.pl15.hollins.pics&path=/b8781628721c#🇮🇹255241 | ⚡️Telegram = t.me/SOSkeyNET
@@ -503,3 +501,5 @@ vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?mode=gun&security
 vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=rankbackoff.cleanfoodshop.org#@meliproxyy
 vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=rankbackoff.cleanfoodshop.org#@vpnsal
 vless://ae83a528-5150-4079-9b9e-18535d734563@15.156.106.238:443?path=/Cpanel/Api/Logs/key=46laxft0q05f4jinicodi4dyu2fozjjxs3wict4rlbrw8e7z0nhihz9r9vi6a75s&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws84-ebde.ir-learn.com#@V2ray_confiig
+vless://ae9bcc43-5fd8-4891-b06e-1c93e2747ed9@45.74.178.41:719?security=none&type=ws&host=play.google.com&path=/api/v2/xtrnwqjbkr?ed=2560&encryption=none#@v2rayng3
+vless://aeb7da2f-1eed-4bfa-8185-8788ca1c89cb@199.232.78.159:443?path=/&security=tls&encryption=none&insecure=0&host=lsjaoijji.global.ssl.fastly.neT&type=ws&allowInsecure=0&sni=ssl.fastly.com#@daredevill_404
